@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mrnitinkushwaha" alt="mrnitinkushwaha" /></a> </p>
 
-- 🔭 I’m currently working on [Alumni hub](alumni360.vercel.app)
+- 🔭 I’m currently working on [Alumni connect](https://alumniconnect-nitin.vercel.app/)
 
-- 👨‍💻 All of my projects are available at [https://mrnitinkushwaha.github.io/myportfolio/](https://mrnitinkushwaha.github.io/myportfolio/)
+- 👨‍💻 All of my projects are available at [my portfolio](https://nitinkushwahav1.vercel.app/)
 
 - 💬 Ask me about **react,Corejava,or Full Stack**
 
